@@ -11,14 +11,13 @@ Faraday 5.25.4 一键离线部署包:双击 `Faraday.exe` 即可运行,无需联
 
 ## 下载与合并
 
-Release 附件分为 3 个分卷(part00 / part01 / part02),全部下载到**同一目录**后,在 Windows 上执行:
+Release 附件分为 3 个分卷(FaradayOffline_Win1100.zip / Win1101.zip / Win1102.zip),全部下载到**同一目录**后,在 Windows 上执行:
 
 ```bat
-copy /b FaradayOffline_Win11.zip.part00+FaradayOffline_Win11.zip.part01+FaradayOffline_Win11.zip.part02 FaradayOffline_Win11.zip
+copy /b FaradayOffline_Win1100.zip+FaradayOffline_Win1101.zip+FaradayOffline_Win1102.zip FaradayOffline_Win11.zip
 ```
 
-然后用系统自带解压或 `tar -xf FaradayOffline_Win11.zip` 解压到本地磁盘(如 `C:\FaradayOffline`)。
-或直接下载并运行 `merge.cmd`(自动合并)。
+然后解压到本地磁盘(如 `C:\FaradayOffline`)。或直接下载 `merge.cmd`(双击自动合并+解压)。
 
 ## 使用
 
