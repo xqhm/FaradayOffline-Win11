@@ -9,15 +9,19 @@ Faraday 5.25.4 一键离线部署包:双击 `Faraday.exe` 即可运行,无需联
 - **报告导入**:支持 docx / pdf / xlsx 漏洞台账上传,owner 列自动同步资产与漏洞负责人
 - **全内置运行时**:Python 3.11 / PostgreSQL 15 / Redis 5 / Ollama,全部离线
 
-## 下载与合并
-
-Release 附件分为 3 个分卷(FaradayOffline_Win1100.zip / Win1101.zip / Win1102.zip),全部下载到**同一目录**后,在 Windows 上执行:
+## 内网下载(git clone,只访问 github.com)
 
 ```bat
-copy /b FaradayOffline_Win1100.zip+FaradayOffline_Win1101.zip+FaradayOffline_Win1102.zip FaradayOffline_Win11.zip
+git clone https://github.com/xqhm/FaradayOffline-Win11.git
+cd FaradayOffline-Win11
+merge.cmd
 ```
 
-然后解压到本地磁盘(如 `C:\FaradayOffline`)。或直接下载 `merge.cmd`(双击自动合并+解压)。
+`merge.cmd` 自动合并 130 个分卷(chunk_000~chunk_129)并解压。合并命令等价于:
+
+```bat
+copy /b chunk_000+chunk_001+...+chunk_129 FaradayOffline_Win11.zip
+```
 
 ## 使用
 
